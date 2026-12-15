@@ -790,7 +790,7 @@ function StatCard({ icon, label, value, sub, progress }) {
         <div>
           <p className="text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider">{label}</p>
           <p className="text-xl font-bold text-gray-900 dark:text-black">{value}</p>
-          {sub && <p className="text-xs text-gray-500 dark:text-gray-400">{sub}</p>}
+          {sub && <p className="text-xs text-gray-500 dark:text-black">{sub}</p>}
         </div>
       </div>
       {progress !== undefined && (
